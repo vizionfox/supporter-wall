@@ -1,0 +1,18 @@
+{
+ "keyholder": [
+  "VizionTheFox",
+  "MapleFox"
+ ],
+ "campfire": [],
+ "styles": {
+  "VizionTheFox": "foxfire",
+  "MapleFox": "leaves"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "id": "9629f64e",
+   "text": "Grab One Today!~"
+  }
+ ]
+}
